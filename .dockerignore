@@ -1,0 +1,13 @@
+.venv
+**/node_modules
+**/dist
+**/__pycache__
+**/.pytest_cache
+**/test-results
+backend/data
+backend/.env
+infrastructure/.env
+ml/models
+ml/data
+ml/notebooks
+.git

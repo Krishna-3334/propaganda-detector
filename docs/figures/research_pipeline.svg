@@ -1,0 +1,199 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1010" viewBox="0 0 1800 1010">
+<rect width="1800" height="1010" fill="#FFFFFF"/>
+<text x="40" y="50" font-size="26" font-weight="700" fill="#1D2329" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >Overall research and development pipeline</text>
+<text x="40" y="78" font-size="15" font-weight="400" fill="#55606A" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >Propaganda Intelligence · sentence-level and meme propaganda detection, from literature review to deployed platform</text>
+<rect x="40" y="112" width="262" height="40" rx="20" fill="#FFFFFF" stroke="#2F3B45" stroke-width="1.6"/>
+<text x="171.0" y="138" font-size="15.5" font-weight="700" fill="#2F3B45" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >1 · Review</text>
+<rect x="332" y="112" width="262" height="40" rx="20" fill="#FFFFFF" stroke="#2F3B45" stroke-width="1.6"/>
+<text x="463.0" y="138" font-size="15.5" font-weight="700" fill="#2F3B45" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >2 · Data</text>
+<rect x="624" y="112" width="262" height="40" rx="20" fill="#FFFFFF" stroke="#2F3B45" stroke-width="1.6"/>
+<text x="755.0" y="138" font-size="15.5" font-weight="700" fill="#2F3B45" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >3 · Pre-processing</text>
+<rect x="916" y="112" width="262" height="40" rx="20" fill="#FFFFFF" stroke="#2F3B45" stroke-width="1.6"/>
+<text x="1047.0" y="138" font-size="15.5" font-weight="700" fill="#2F3B45" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >4 · Modelling</text>
+<rect x="1208" y="112" width="262" height="40" rx="20" fill="#FFFFFF" stroke="#2F3B45" stroke-width="1.6"/>
+<text x="1339.0" y="138" font-size="15.5" font-weight="700" fill="#2F3B45" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >5 · Evaluation</text>
+<rect x="1500" y="112" width="262" height="40" rx="20" fill="#FFFFFF" stroke="#2F3B45" stroke-width="1.6"/>
+<text x="1631.0" y="138" font-size="15.5" font-weight="700" fill="#2F3B45" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >6 · Deployment</text>
+<rect x="40" y="178" width="262" height="604" rx="10" fill="#F3F4F5" stroke="#B7BEC4" stroke-width="1.4"/>
+<rect x="40" y="178" width="262" height="34" rx="10" fill="#2F3B45"/>
+<rect x="40" y="198" width="262" height="14" fill="#2F3B45"/>
+<text x="54" y="201" font-size="11.5" font-weight="700" fill="#FFFFFF" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" letter-spacing="1.4">PHASE I</text>
+<text x="54" y="238" font-size="16.5" font-weight="700" fill="#2F3B45" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >Literature review</text>
+<text x="54" y="264" font-size="13.5" font-weight="400" fill="#2B333A" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >Systematic review, PRISMA flow</text>
+<rect x="54.0" y="300" width="234.0" height="34" rx="6" fill="#FFFFFF" stroke="#8C969F" stroke-width="1.2"/>
+<text x="171.0" y="322" font-size="13.5" font-weight="400" fill="#1D2329" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >Identified  266</text>
+<rect x="70.38" y="344" width="201.24" height="34" rx="6" fill="#FFFFFF" stroke="#8C969F" stroke-width="1.2"/>
+<text x="171.0" y="366" font-size="13.5" font-weight="400" fill="#1D2329" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >Screened  244</text>
+<rect x="91.44" y="388" width="159.12" height="34" rx="6" fill="#FFFFFF" stroke="#8C969F" stroke-width="1.2"/>
+<text x="171.0" y="410" font-size="13.5" font-weight="400" fill="#1D2329" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >Assessed  44</text>
+<rect x="112.5" y="432" width="117.0" height="34" rx="6" fill="#FFFFFF" stroke="#8C969F" stroke-width="1.2"/>
+<text x="171.0" y="454" font-size="13.5" font-weight="700" fill="#1D2329" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >Included  8</text>
+<text x="54" y="478" font-size="12" font-weight="400" fill="#55606A" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >259 database records + 7 other</text>
+<text x="54" y="494" font-size="12" font-weight="400" fill="#55606A" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >sources; 15 duplicates removed</text>
+<text x="54" y="528" font-size="13.5" font-weight="700" fill="#1D2329" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >What the review fed forward</text>
+<text x="54" y="551" font-size="13.5" font-weight="400" fill="#2B333A" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >• Technique taxonomy and gaps</text>
+<text x="54" y="572" font-size="13.5" font-weight="400" fill="#2B333A" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >• Benchmarks: PTC, SemEval-2024</text>
+<text x="54" y="593" font-size="13.5" font-weight="400" fill="#2B333A" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >• Compare with a word baseline</text>
+<text x="54" y="614" font-size="13.5" font-weight="400" fill="#2B333A" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >• Measure what the image adds</text>
+<text x="54" y="635" font-size="13.5" font-weight="400" fill="#2B333A" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >• Plan time-split testing</text>
+<rect x="332" y="178" width="262" height="290" rx="10" fill="#EEF4FA" stroke="#9DB9D6" stroke-width="1.4"/>
+<rect x="332" y="178" width="262" height="34" rx="10" fill="#1F4E79"/>
+<rect x="332" y="198" width="262" height="14" fill="#1F4E79"/>
+<text x="346" y="201" font-size="11.5" font-weight="700" fill="#FFFFFF" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" letter-spacing="1.4">TEXT</text>
+<text x="346" y="238" font-size="16.5" font-weight="700" fill="#1F4E79" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >PTC corpus</text>
+<text x="346" y="264" font-size="13.5" font-weight="400" fill="#2B333A" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >SemEval-2020 Task 11 news</text>
+<text x="346" y="285" font-size="13.5" font-weight="400" fill="#2B333A" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >Fragment-level labels,</text>
+<text x="346" y="306" font-size="13.5" font-weight="400" fill="#2B333A" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >14 propaganda techniques</text>
+<line x1="346" y1="318" x2="580" y2="318" stroke="#9DB9D6" stroke-width="1"/>
+<text x="346" y="335" font-size="13.5" font-weight="700" fill="#1D2329" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >Split by article</text>
+<text x="346" y="356" font-size="13.5" font-weight="400" fill="#1D2329" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >Train</text>
+<text x="580" y="356" font-size="15" font-weight="700" fill="#1F4E79" text-anchor="end" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >12,252</text>
+<text x="346" y="377" font-size="13.5" font-weight="400" fill="#1D2329" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >Validation</text>
+<text x="580" y="377" font-size="15" font-weight="700" fill="#1F4E79" text-anchor="end" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >1,741</text>
+<text x="346" y="398" font-size="13.5" font-weight="400" fill="#1D2329" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >Test</text>
+<text x="580" y="398" font-size="15" font-weight="700" fill="#1F4E79" text-anchor="end" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >2,680</text>
+<rect x="332" y="492" width="262" height="290" rx="10" fill="#FCF3E6" stroke="#DDB98A" stroke-width="1.4"/>
+<rect x="332" y="492" width="262" height="34" rx="10" fill="#8A5410"/>
+<rect x="332" y="512" width="262" height="14" fill="#8A5410"/>
+<text x="346" y="515" font-size="11.5" font-weight="700" fill="#FFFFFF" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" letter-spacing="1.4">MEME</text>
+<text x="346" y="552" font-size="16.5" font-weight="700" fill="#8A5410" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >SemEval-2024 Task 4</text>
+<text x="346" y="578" font-size="13.5" font-weight="400" fill="#2B333A" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >English memes: image + caption</text>
+<line x1="346" y1="590" x2="580" y2="590" stroke="#DDB98A" stroke-width="1"/>
+<text x="346" y="607" font-size="13.5" font-weight="700" fill="#1D2329" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >2b · propaganda or not</text>
+<text x="346" y="628" font-size="13.5" font-weight="400" fill="#2B333A" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >1,200 train · 150 val · 300 dev</text>
+<line x1="346" y1="640" x2="580" y2="640" stroke="#DDB98A" stroke-width="1"/>
+<text x="346" y="657" font-size="13.5" font-weight="700" fill="#1D2329" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >2a · techniques (22 labels)</text>
+<text x="346" y="678" font-size="13.5" font-weight="400" fill="#2B333A" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >7,000 train · 500 val · 1,000 dev</text>
+<rect x="624" y="178" width="262" height="290" rx="10" fill="#EEF4FA" stroke="#9DB9D6" stroke-width="1.4"/>
+<rect x="624" y="178" width="262" height="34" rx="10" fill="#1F4E79"/>
+<rect x="624" y="198" width="262" height="14" fill="#1F4E79"/>
+<text x="638" y="201" font-size="11.5" font-weight="700" fill="#FFFFFF" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" letter-spacing="1.4">TEXT</text>
+<text x="638" y="238" font-size="16.5" font-weight="700" fill="#1F4E79" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >Sentences and spans</text>
+<text x="638" y="264" font-size="13.5" font-weight="400" fill="#2B333A" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >Sentence splitting</text>
+<text x="638" y="285" font-size="13.5" font-weight="400" fill="#2B333A" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >RoBERTa tokenisation</text>
+<text x="638" y="306" font-size="13.5" font-weight="400" fill="#2B333A" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >(up to 160 tokens)</text>
+<text x="638" y="327" font-size="13.5" font-weight="400" fill="#2B333A" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >Fragment offsets → token-level</text>
+<text x="638" y="348" font-size="13.5" font-weight="400" fill="#2B333A" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >span labels</text>
+<text x="638" y="369" font-size="13.5" font-weight="400" fill="#2B333A" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >Techniques as multi-hot vectors</text>
+<rect x="624" y="492" width="262" height="290" rx="10" fill="#FCF3E6" stroke="#DDB98A" stroke-width="1.4"/>
+<rect x="624" y="492" width="262" height="34" rx="10" fill="#8A5410"/>
+<rect x="624" y="512" width="262" height="14" fill="#8A5410"/>
+<text x="638" y="515" font-size="11.5" font-weight="700" fill="#FFFFFF" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" letter-spacing="1.4">MEME</text>
+<text x="638" y="552" font-size="16.5" font-weight="700" fill="#8A5410" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >Image + caption</text>
+<text x="638" y="578" font-size="13.5" font-weight="400" fill="#2B333A" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >Image and typed caption</text>
+<text x="638" y="599" font-size="13.5" font-weight="400" fill="#2B333A" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >paired by meme id</text>
+<text x="638" y="620" font-size="13.5" font-weight="400" fill="#2B333A" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >CLIP image preprocessing,</text>
+<text x="638" y="641" font-size="13.5" font-weight="400" fill="#2B333A" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >caption up to 77 tokens</text>
+<text x="638" y="662" font-size="13.5" font-weight="400" fill="#2B333A" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >Embeddings computed once</text>
+<text x="638" y="683" font-size="13.5" font-weight="400" fill="#2B333A" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >and cached</text>
+<text x="638" y="704" font-size="13.5" font-weight="400" fill="#2B333A" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >10% of train held out for</text>
+<text x="638" y="725" font-size="13.5" font-weight="400" fill="#2B333A" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >epoch and threshold choice</text>
+<rect x="916" y="178" width="262" height="290" rx="10" fill="#EEF4FA" stroke="#9DB9D6" stroke-width="1.4"/>
+<rect x="916" y="178" width="262" height="34" rx="10" fill="#1F4E79"/>
+<rect x="916" y="198" width="262" height="14" fill="#1F4E79"/>
+<text x="930" y="201" font-size="11.5" font-weight="700" fill="#FFFFFF" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" letter-spacing="1.4">TEXT</text>
+<text x="930" y="238" font-size="16.5" font-weight="700" fill="#1F4E79" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >Baseline + RoBERTa</text>
+<text x="930" y="264" font-size="13.5" font-weight="700" fill="#1D2329" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >Baseline</text>
+<text x="930" y="285" font-size="13.5" font-weight="400" fill="#2B333A" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >TF-IDF (1–2 grams)</text>
+<text x="930" y="306" font-size="13.5" font-weight="400" fill="#2B333A" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >+ logistic regression</text>
+<line x1="930" y1="318" x2="1164" y2="318" stroke="#9DB9D6" stroke-width="1"/>
+<text x="930" y="335" font-size="13.5" font-weight="700" fill="#1D2329" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >RoBERTa-base, multi-task</text>
+<text x="930" y="356" font-size="13.5" font-weight="400" fill="#2B333A" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >① propaganda / not</text>
+<text x="930" y="377" font-size="13.5" font-weight="400" fill="#2B333A" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >② 14 techniques (multi-label)</text>
+<text x="930" y="398" font-size="13.5" font-weight="400" fill="#2B333A" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >③ fragment spans (token level)</text>
+<rect x="916" y="492" width="262" height="290" rx="10" fill="#FCF3E6" stroke="#DDB98A" stroke-width="1.4"/>
+<rect x="916" y="492" width="262" height="34" rx="10" fill="#8A5410"/>
+<rect x="916" y="512" width="262" height="14" fill="#8A5410"/>
+<text x="930" y="515" font-size="11.5" font-weight="700" fill="#FFFFFF" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" letter-spacing="1.4">MEME</text>
+<text x="930" y="552" font-size="16.5" font-weight="700" fill="#8A5410" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >CLIP + MLP heads</text>
+<text x="930" y="578" font-size="13.5" font-weight="400" fill="#2B333A" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >Frozen CLIP ViT-B/32 encoder</text>
+<text x="930" y="599" font-size="13.5" font-weight="400" fill="#2B333A" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >+ small MLP head per task</text>
+<text x="930" y="620" font-size="13.5" font-weight="400" fill="#2B333A" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >① propaganda / not (2b)</text>
+<text x="930" y="641" font-size="13.5" font-weight="400" fill="#2B333A" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >② 22 techniques (2a)</text>
+<line x1="930" y1="653" x2="1164" y2="653" stroke="#DDB98A" stroke-width="1"/>
+<text x="930" y="670" font-size="13.5" font-weight="700" fill="#1D2329" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >Ablation</text>
+<text x="930" y="691" font-size="13.5" font-weight="400" fill="#2B333A" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >caption only · image only ·</text>
+<text x="930" y="712" font-size="13.5" font-weight="400" fill="#2B333A" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >caption + image</text>
+<rect x="1208" y="178" width="262" height="290" rx="10" fill="#EEF4FA" stroke="#9DB9D6" stroke-width="1.4"/>
+<rect x="1208" y="178" width="262" height="34" rx="10" fill="#1F4E79"/>
+<rect x="1208" y="198" width="262" height="14" fill="#1F4E79"/>
+<text x="1222" y="201" font-size="11.5" font-weight="700" fill="#FFFFFF" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" letter-spacing="1.4">TEXT</text>
+<text x="1222" y="238" font-size="16.5" font-weight="700" fill="#1F4E79" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >2,680 unseen sentences</text>
+<text x="1222" y="264" font-size="13.5" font-weight="400" fill="#1D2329" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >Sentence F1</text>
+<text x="1456" y="264" font-size="15" font-weight="700" fill="#1F4E79" text-anchor="end" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >0.58</text>
+<text x="1222" y="285" font-size="13.5" font-weight="400" fill="#1D2329" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >Baseline sentence F1</text>
+<text x="1456" y="285" font-size="15" font-weight="700" fill="#1F4E79" text-anchor="end" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >0.46</text>
+<text x="1222" y="306" font-size="13.5" font-weight="400" fill="#1D2329" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >Technique micro-F1</text>
+<text x="1456" y="306" font-size="15" font-weight="700" fill="#1F4E79" text-anchor="end" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >0.29</text>
+<text x="1222" y="327" font-size="13.5" font-weight="400" fill="#1D2329" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >Span F1</text>
+<text x="1456" y="327" font-size="15" font-weight="700" fill="#1F4E79" text-anchor="end" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >0.39</text>
+<line x1="1222" y1="339" x2="1456" y2="339" stroke="#9DB9D6" stroke-width="1"/>
+<text x="1222" y="356" font-size="13.5" font-weight="400" fill="#2B333A" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >Confusion matrix, ROC and</text>
+<text x="1222" y="377" font-size="13.5" font-weight="400" fill="#2B333A" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >precision-recall curves</text>
+<rect x="1208" y="492" width="262" height="290" rx="10" fill="#FCF3E6" stroke="#DDB98A" stroke-width="1.4"/>
+<rect x="1208" y="492" width="262" height="34" rx="10" fill="#8A5410"/>
+<rect x="1208" y="512" width="262" height="14" fill="#8A5410"/>
+<text x="1222" y="515" font-size="11.5" font-weight="700" fill="#FFFFFF" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" letter-spacing="1.4">MEME</text>
+<text x="1222" y="552" font-size="16.5" font-weight="700" fill="#8A5410" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >Validation and dev sets</text>
+<text x="1222" y="578" font-size="13.5" font-weight="700" fill="#1D2329" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >Propaganda or not (150 memes)</text>
+<text x="1222" y="599" font-size="13.5" font-weight="400" fill="#1D2329" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >Accuracy</text>
+<text x="1456" y="599" font-size="15" font-weight="700" fill="#8A5410" text-anchor="end" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >79%</text>
+<text x="1222" y="620" font-size="13.5" font-weight="400" fill="#1D2329" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >Macro-F1</text>
+<text x="1456" y="620" font-size="15" font-weight="700" fill="#8A5410" text-anchor="end" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >0.73</text>
+<text x="1222" y="641" font-size="13.5" font-weight="700" fill="#1D2329" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >Techniques (500 memes)</text>
+<text x="1222" y="662" font-size="13.5" font-weight="400" fill="#1D2329" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >Micro-F1</text>
+<text x="1456" y="662" font-size="15" font-weight="700" fill="#8A5410" text-anchor="end" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >0.52</text>
+<line x1="1222" y1="674" x2="1456" y2="674" stroke="#DDB98A" stroke-width="1"/>
+<text x="1222" y="691" font-size="13.5" font-weight="700" fill="#1D2329" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >Dev check (never used in tuning)</text>
+<text x="1222" y="712" font-size="13.5" font-weight="400" fill="#2B333A" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >77% accuracy · micro-F1 0.53</text>
+<rect x="1500" y="178" width="262" height="604" rx="10" fill="#F3F4F5" stroke="#B7BEC4" stroke-width="1.4"/>
+<rect x="1500" y="178" width="262" height="34" rx="10" fill="#2F3B45"/>
+<rect x="1500" y="198" width="262" height="14" fill="#2F3B45"/>
+<text x="1514" y="201" font-size="11.5" font-weight="700" fill="#FFFFFF" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" letter-spacing="1.4">PHASE II</text>
+<text x="1514" y="238" font-size="16.5" font-weight="700" fill="#2F3B45" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >Propaganda Intelligence</text>
+<text x="1514" y="264" font-size="13.5" font-weight="400" fill="#2B333A" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >Web platform</text>
+<line x1="1514" y1="276" x2="1748" y2="276" stroke="#B7BEC4" stroke-width="1"/>
+<text x="1514" y="293" font-size="13.5" font-weight="700" fill="#1D2329" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >Interface</text>
+<text x="1514" y="314" font-size="13.5" font-weight="400" fill="#2B333A" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >React + TypeScript app</text>
+<text x="1514" y="335" font-size="13.5" font-weight="400" fill="#2B333A" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >Text, Meme and Investigation</text>
+<text x="1514" y="356" font-size="13.5" font-weight="400" fill="#2B333A" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >instruments</text>
+<text x="1514" y="377" font-size="13.5" font-weight="400" fill="#2B333A" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >History and PDF reports</text>
+<line x1="1514" y1="389" x2="1748" y2="389" stroke="#B7BEC4" stroke-width="1"/>
+<text x="1514" y="406" font-size="13.5" font-weight="700" fill="#1D2329" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >Service</text>
+<text x="1514" y="427" font-size="13.5" font-weight="400" fill="#2B333A" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >FastAPI with sign-in</text>
+<text x="1514" y="448" font-size="13.5" font-weight="400" fill="#2B333A" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >ML gateway loads the trained</text>
+<text x="1514" y="469" font-size="13.5" font-weight="400" fill="#2B333A" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >text and meme models</text>
+<text x="1514" y="490" font-size="13.5" font-weight="400" fill="#2B333A" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >Performance page reads the</text>
+<text x="1514" y="511" font-size="13.5" font-weight="400" fill="#2B333A" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >saved evaluation files</text>
+<line x1="1514" y1="523" x2="1748" y2="523" stroke="#B7BEC4" stroke-width="1"/>
+<text x="1514" y="540" font-size="13.5" font-weight="700" fill="#1D2329" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >Storage and hosting</text>
+<text x="1514" y="561" font-size="13.5" font-weight="400" fill="#2B333A" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >PostgreSQL (SQLite locally)</text>
+<text x="1514" y="582" font-size="13.5" font-weight="400" fill="#2B333A" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >Docker Compose + nginx</text>
+<line x1="304" y1="335.0" x2="321" y2="335.0" stroke="#5B6670" stroke-width="2.4"/>
+<path d="M319,328.0 L330,335.0 L319,342.0 Z" fill="#5B6670"/>
+<line x1="304" y1="649.0" x2="321" y2="649.0" stroke="#5B6670" stroke-width="2.4"/>
+<path d="M319,642.0 L330,649.0 L319,656.0 Z" fill="#5B6670"/>
+<line x1="596" y1="335.0" x2="613" y2="335.0" stroke="#5B6670" stroke-width="2.4"/>
+<path d="M611,328.0 L622,335.0 L611,342.0 Z" fill="#5B6670"/>
+<line x1="596" y1="649.0" x2="613" y2="649.0" stroke="#5B6670" stroke-width="2.4"/>
+<path d="M611,642.0 L622,649.0 L611,656.0 Z" fill="#5B6670"/>
+<line x1="888" y1="335.0" x2="905" y2="335.0" stroke="#5B6670" stroke-width="2.4"/>
+<path d="M903,328.0 L914,335.0 L903,342.0 Z" fill="#5B6670"/>
+<line x1="888" y1="649.0" x2="905" y2="649.0" stroke="#5B6670" stroke-width="2.4"/>
+<path d="M903,642.0 L914,649.0 L903,656.0 Z" fill="#5B6670"/>
+<line x1="1180" y1="335.0" x2="1197" y2="335.0" stroke="#5B6670" stroke-width="2.4"/>
+<path d="M1195,328.0 L1206,335.0 L1195,342.0 Z" fill="#5B6670"/>
+<line x1="1180" y1="649.0" x2="1197" y2="649.0" stroke="#5B6670" stroke-width="2.4"/>
+<path d="M1195,642.0 L1206,649.0 L1195,656.0 Z" fill="#5B6670"/>
+<line x1="1472" y1="335.0" x2="1489" y2="335.0" stroke="#5B6670" stroke-width="2.4"/>
+<path d="M1487,328.0 L1498,335.0 L1487,342.0 Z" fill="#5B6670"/>
+<line x1="1472" y1="649.0" x2="1489" y2="649.0" stroke="#5B6670" stroke-width="2.4"/>
+<path d="M1487,642.0 L1498,649.0 L1487,656.0 Z" fill="#5B6670"/>
+<rect x="40" y="842" width="1722" height="92" rx="10" fill="#FFFFFF" stroke="#2F3B45" stroke-width="1.4" stroke-dasharray="7 5"/>
+<text x="58" y="874" font-size="16" font-weight="700" fill="#2F3B45" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >Future work · driven by the evaluation results</text>
+<text x="58" y="904" font-size="14" font-weight="400" fill="#2B333A" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >Raise technique-level scores  ·  better span localisation  ·  time-split and campaign-aware drift tests  ·  more platforms and languages  ·  research paper and documented model release</text>
+<line x1="1339.0" y1="784" x2="1339.0" y2="832" stroke="#5B6670" stroke-width="2.4" stroke-dasharray="6 4"/>
+<path d="M1332.0,830 L1339.0,841 L1346.0,830 Z" fill="#5B6670"/>
+<text x="1351.0" y="818" font-size="12.5" font-weight="400" fill="#55606A" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-style="italic">results set the next steps</text>
+<text x="40" y="982" font-size="12" font-weight="400" fill="#55606A" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >All figures are read from the project&#x27;s saved evaluation files (ml/models/*/metrics.json). Meme scores are on the labelled validation and dev files, not the hidden SemEval test set.</text>
+</svg>

@@ -1,0 +1,354 @@
+@import "tailwindcss";
+@import "@fontsource/instrument-serif/400.css";
+@import "@fontsource/instrument-serif/400-italic.css";
+@import "@fontsource-variable/geist";
+@import "@fontsource-variable/geist-mono";
+
+/* Theme design tokens. Dynamic CSS variables configured per theme. */
+:root,
+html[data-theme="midnight-dark"],
+html:not([data-theme]) {
+  color-scheme: dark;
+
+  /* Backgrounds & surfaces */
+  --color-ink-950: #07080a;
+  --color-ink-900: #0c0e11;
+  --color-graphite-800: #13161a;
+  --color-graphite-700: #1b1f25;
+  --color-graphite-600: #282d35;
+  --color-graphite-500: #3a4049;
+
+  /* Navy accents/depth */
+  --color-navy-950: #070d18;
+  --color-navy-900: #0a1322;
+  --color-navy-800: #101d32;
+  --color-navy-700: #182a45;
+
+  /* Bronze accents */
+  --color-bronze-200: #e6cfa8;
+  --color-bronze-300: #d4b281;
+  --color-bronze-400: #bf965e;
+  --color-bronze-500: #9f7942;
+  --color-bronze-700: #574024;
+  --color-bronze-900: #2a2014;
+
+  /* Typography / Bone */
+  --color-bone-50: #f3eee4;
+  --color-bone-200: #cdc6b8;
+  --color-bone-400: #989287;
+  --color-bone-600: #66625b;
+
+  /* Status accents */
+  --color-ember-400: #d0674b;
+  --color-ember-900: #3a1a13;
+  --color-sage-400: #86a892;
+  --color-sage-900: #16261d;
+  --color-amber-400: #e0b04a;
+
+  /* 3D and cool accents */
+  --color-violet-300: #a99fe6;
+  --color-violet-400: #8577d6;
+  --color-violet-700: #3a3470;
+  --color-violet-900: #17142e;
+
+  /* Chart tokens */
+  --chart-grid: #1b1f25;
+  --chart-primary: #bf965e;
+  --chart-secondary: #574024;
+  --chart-axis: #989287;
+  --chart-tooltip-bg: #13161a;
+  --chart-tooltip-border: #282d35;
+
+  /* Glassmorphism tokens */
+  --glass-bg: rgba(19, 22, 26, 0.7);
+  --glass-border: rgba(40, 45, 53, 0.6);
+  --glass-highlight: rgba(255, 255, 255, 0.05);
+
+  /* Component specific adjustments */
+  --app-bg: #07080a;
+  --app-sidebar-bg: #0c0e11;
+  --app-header-bg: rgba(7, 8, 10, 0.92);
+  --app-border: #1b1f25;
+  --app-card-bg: #13161a;
+  --app-field-bg: #0c0e11;
+  --app-popover-bg: #13161a;
+}
+
+/* 2. Clean Light: Crisp editorial light palette */
+html[data-theme="clean-light"] {
+  color-scheme: light;
+
+  /* Backgrounds & surfaces: Soft warm ivory to clean paper white */
+  --color-ink-950: #f7f6f2;
+  --color-ink-900: #ffffff;
+  --color-graphite-800: #f1eee7;
+  --color-graphite-700: #e2ddd3;
+  --color-graphite-600: #d1cbc0;
+  --color-graphite-500: #b5ada0;
+
+  /* Subtle deep contrasts */
+  --color-navy-950: #eae7df;
+  --color-navy-900: #f3f0e8;
+  --color-navy-800: #e5e0d4;
+  --color-navy-700: #d8d2c4;
+
+  /* Refined warm bronze/amber */
+  --color-bronze-200: #73542a;
+  --color-bronze-300: #8b6635;
+  --color-bronze-400: #a37a42;
+  --color-bronze-500: #855f2b;
+  --color-bronze-700: #eddcc4;
+  --color-bronze-900: #f8efe2;
+
+  /* Typography: Rich charcoal to muted warm slate */
+  --color-bone-50: #14161a;
+  --color-bone-200: #2d323b;
+  --color-bone-400: #626a78;
+  --color-bone-600: #8e96a4;
+
+  /* Status accents */
+  --color-ember-400: #c2410c;
+  --color-ember-900: #ffedd5;
+  --color-sage-400: #15803d;
+  --color-sage-900: #dcfce7;
+  --color-amber-400: #b45309;
+
+  /* 3D violet counterpart */
+  --color-violet-300: #6d28d9;
+  --color-violet-400: #7c3aed;
+  --color-violet-700: #ddd6fe;
+  --color-violet-900: #ede9fe;
+
+  /* Chart tokens */
+  --chart-grid: #e2ddd3;
+  --chart-primary: #a37a42;
+  --chart-secondary: #d1cbc0;
+  --chart-axis: #626a78;
+  --chart-tooltip-bg: #ffffff;
+  --chart-tooltip-border: #d1cbc0;
+
+  /* Glassmorphism tokens */
+  --glass-bg: rgba(255, 255, 255, 0.75);
+  --glass-border: rgba(226, 221, 211, 0.8);
+  --glass-highlight: rgba(255, 255, 255, 0.6);
+
+  --app-bg: #f7f6f2;
+  --app-sidebar-bg: #ffffff;
+  --app-header-bg: rgba(247, 246, 242, 0.94);
+  --app-border: #e2ddd3;
+  --app-card-bg: #ffffff;
+  --app-field-bg: #ffffff;
+  --app-popover-bg: #ffffff;
+}
+
+/* 3. Midnight Blue: Deep naval command-center theme with electric accents */
+html[data-theme="midnight-blue"] {
+  color-scheme: dark;
+
+  /* Deep ocean obsidian */
+  --color-ink-950: #050a14;
+  --color-ink-900: #0a1324;
+  --color-graphite-800: #0e1c36;
+  --color-graphite-700: #172c54;
+  --color-graphite-600: #234278;
+  --color-graphite-500: #33599e;
+
+  /* Navy gradients */
+  --color-navy-950: #03070e;
+  --color-navy-900: #07101f;
+  --color-navy-800: #0c1c38;
+  --color-navy-700: #132a54;
+
+  /* Refined electric sky / cyan highlights replacing bronze */
+  --color-bronze-200: #bae6fd;
+  --color-bronze-300: #7dd3fc;
+  --color-bronze-400: #38bdf8;
+  --color-bronze-500: #0284c7;
+  --color-bronze-700: #0369a1;
+  --color-bronze-900: #082f49;
+
+  /* Typography / crisp ice-white */
+  --color-bone-50: #f0f6ff;
+  --color-bone-200: #cbdcf7;
+  --color-bone-400: #8aa6d4;
+  --color-bone-600: #5977a8;
+
+  /* Status accents */
+  --color-ember-400: #f87171;
+  --color-ember-900: #450a0a;
+  --color-sage-400: #34d399;
+  --color-sage-900: #022c22;
+  --color-amber-400: #fbbf24;
+
+  /* Cool complementary */
+  --color-violet-300: #c084fc;
+  --color-violet-400: #a855f7;
+  --color-violet-700: #581c87;
+  --color-violet-900: #2e1065;
+
+  /* Chart tokens */
+  --chart-grid: #172c54;
+  --chart-primary: #38bdf8;
+  --chart-secondary: #172c54;
+  --chart-axis: #8aa6d4;
+  --chart-tooltip-bg: #0e1c36;
+  --chart-tooltip-border: #234278;
+
+  /* Glassmorphism tokens */
+  --glass-bg: rgba(14, 28, 54, 0.7);
+  --glass-border: rgba(35, 66, 120, 0.65);
+  --glass-highlight: rgba(56, 189, 248, 0.08);
+
+  --app-bg: #050a14;
+  --app-sidebar-bg: #0a1324;
+  --app-header-bg: rgba(5, 10, 20, 0.92);
+  --app-border: #172c54;
+  --app-card-bg: #0e1c36;
+  --app-field-bg: #0a1324;
+  --app-popover-bg: #0e1c36;
+}
+
+/* Connect Tailwind v4 @theme tokens to the CSS custom properties */
+@theme {
+  --color-ink-950: var(--color-ink-950);
+  --color-ink-900: var(--color-ink-900);
+  --color-graphite-800: var(--color-graphite-800);
+  --color-graphite-700: var(--color-graphite-700);
+  --color-graphite-600: var(--color-graphite-600);
+  --color-graphite-500: var(--color-graphite-500);
+  --color-navy-950: var(--color-navy-950);
+  --color-navy-900: var(--color-navy-900);
+  --color-navy-800: var(--color-navy-800);
+  --color-navy-700: var(--color-navy-700);
+  --color-bronze-200: var(--color-bronze-200);
+  --color-bronze-300: var(--color-bronze-300);
+  --color-bronze-400: var(--color-bronze-400);
+  --color-bronze-500: var(--color-bronze-500);
+  --color-bronze-700: var(--color-bronze-700);
+  --color-bronze-900: var(--color-bronze-900);
+  --color-bone-50: var(--color-bone-50);
+  --color-bone-200: var(--color-bone-200);
+  --color-bone-400: var(--color-bone-400);
+  --color-bone-600: var(--color-bone-600);
+  --color-ember-400: var(--color-ember-400);
+  --color-ember-900: var(--color-ember-900);
+  --color-sage-400: var(--color-sage-400);
+  --color-sage-900: var(--color-sage-900);
+  --color-amber-400: var(--color-amber-400);
+  --color-violet-300: var(--color-violet-300);
+  --color-violet-400: var(--color-violet-400);
+  --color-violet-700: var(--color-violet-700);
+  --color-violet-900: var(--color-violet-900);
+
+  --font-serif: "Instrument Serif", "Iowan Old Style", Georgia, serif;
+  --font-sans: "Geist Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "Geist Mono Variable", ui-monospace, "SF Mono", Menlo, monospace;
+
+  --breakpoint-md: 48rem;
+  --breakpoint-lg: 64rem;
+  --breakpoint-xl: 80rem;
+  --breakpoint-2xl: 90rem;
+
+  --ease-out-soft: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Glassmorphism utilities */
+@utility glass-panel {
+  background: var(--glass-bg);
+  border: 1px solid var(--glass-border);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  box-shadow: 0 16px 36px -10px rgba(0, 0, 0, 0.35), inset 0 1px 1px var(--glass-highlight);
+}
+
+@utility glass-card {
+  background: var(--glass-bg);
+  border: 1px solid var(--glass-border);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 8px 24px -6px rgba(0, 0, 0, 0.25), inset 0 1px 0 var(--glass-highlight);
+}
+
+/* Fallback for environments without backdrop-filter support */
+@supports not ((-webkit-backdrop-filter: blur(1px)) or (backdrop-filter: blur(1px))) {
+  .glass-panel,
+  .glass-card {
+    background: var(--color-graphite-800);
+    border: 1px solid var(--color-graphite-600);
+  }
+}
+
+/* Type styles (Figma text styles). Display sizes are fluid between mobile and desktop. */
+@utility display-hero { font-family: var(--font-serif); font-size: clamp(3.25rem, 9.4vw, 8.5rem); line-height: 0.92; letter-spacing: -0.025em; }
+@utility display-xl { font-family: var(--font-serif); font-size: clamp(2.75rem, 6.2vw, 6rem); line-height: 0.98; letter-spacing: -0.02em; }
+@utility display-l { font-family: var(--font-serif); font-size: clamp(2.25rem, 4.4vw, 4rem); line-height: 1.02; letter-spacing: -0.015em; }
+@utility display-m { font-family: var(--font-serif); font-size: clamp(1.75rem, 3vw, 2.75rem); line-height: 1.1; letter-spacing: -0.01em; }
+@utility display-s { font-family: var(--font-serif); font-size: clamp(1.375rem, 2.1vw, 2rem); line-height: 1.16; letter-spacing: -0.005em; }
+@utility label-caps { font-family: var(--font-mono); font-size: 0.6875rem; font-weight: 500; line-height: 1.4; letter-spacing: 0.14em; text-transform: uppercase; }
+@utility label-caps-s { font-family: var(--font-mono); font-size: 0.625rem; line-height: 1.4; letter-spacing: 0.16em; text-transform: uppercase; }
+@utility data-m { font-family: var(--font-mono); font-size: 0.8125rem; line-height: 1.4; font-variant-numeric: tabular-nums; }
+@utility body-l { font-size: clamp(1rem, 1.4vw, 1.25rem); line-height: 1.55; font-weight: 300; }
+
+@layer base {
+  html {
+    background: var(--color-ink-950);
+    -webkit-text-size-adjust: 100%;
+    transition: background-color 280ms cubic-bezier(0.22, 1, 0.36, 1), color 280ms cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  body {
+    margin: 0;
+    min-height: 100dvh;
+    background: var(--color-ink-950);
+    color: var(--color-bone-50);
+    font-family: var(--font-sans);
+    font-size: 0.9375rem;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+    transition: background-color 280ms cubic-bezier(0.22, 1, 0.36, 1), color 280ms cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  ::selection {
+    background: var(--color-bronze-700);
+    color: var(--color-bone-50);
+  }
+  :focus-visible {
+    outline: 1px solid var(--color-bronze-300);
+    outline-offset: 3px;
+  }
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+  button {
+    cursor: pointer;
+  }
+  button:disabled {
+    cursor: not-allowed;
+  }
+}
+
+@keyframes pi-indeterminate { 0% { transform: translateX(-100%); } 100% { transform: translateX(350%); } }
+@keyframes pi-drift { 0% { transform: translate3d(0, 0, 0) rotate(0deg); } 100% { transform: translate3d(-1.5%, 1%, 0) rotate(4deg); } }
+.pi-indeterminate { animation: pi-indeterminate 1.4s var(--ease-out-soft) infinite; }
+.pi-drift { animation: pi-drift 28s ease-in-out infinite alternate; transform-origin: center; }
+@keyframes pi-scroll-cue { 0% { transform: translateY(-110%); } 60%, 100% { transform: translateY(240%); } }
+@keyframes pi-scan { 0% { top: 0%; opacity: 0; } 12%, 88% { opacity: 1; } 100% { top: 100%; opacity: 0; } }
+.pi-scroll-cue { animation: pi-scroll-cue 2.2s var(--ease-out-soft) infinite; }
+.pi-scan-line { animation: pi-scan 1.7s cubic-bezier(0.45, 0, 0.55, 1) infinite; }
+
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) {
+  html, body {
+    scroll-behavior: auto;
+    transition: none !important;
+  }
+  .pi-drift, .pi-scroll-cue, .pi-scan-line { animation: none; }
+  .pi-indeterminate { animation-duration: 3s; }
+}
+html[data-reduce-motion="true"],
+html[data-reduce-motion="true"] body,
+html[data-reduce-motion="true"] * {
+  scroll-behavior: auto;
+  transition: none !important;
+}
+html[data-reduce-motion="true"] :is(.pi-drift, .pi-scroll-cue, .pi-scan-line) { animation: none; }

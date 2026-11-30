@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.DS_Store
+backend/data/
+backend/.env
+infrastructure/.env
+ml/models/*
+!ml/models/.keep
+ml/data/*
+!ml/data/.keep
+frontend/node_modules/
+frontend/dist/
+frontend/test-results/
+*.log

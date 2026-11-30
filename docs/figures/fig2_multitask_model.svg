@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1080" viewBox="0 0 1500 1080">
+<rect width="1500" height="1080" fill="#FFFFFF"/>
+<defs><marker id="ah" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#5B6670"/></marker></defs>
+<text x="40" y="46" font-size="24" font-weight="700" fill="#1D2329" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >Multi-task model</text>
+<text x="40" y="72" font-size="14" font-weight="400" fill="#55606A" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >One shared RoBERTa-base encoder; three heads trained together, so every gradient reaches the same encoder</text>
+<rect x="370" y="100" width="760" height="72" rx="10" fill="#F3F4F5" stroke="#B7BEC4" stroke-width="1.5"/>
+<text x="750.0" y="128" font-size="16" font-weight="700" fill="#2F3B45" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >Input sentence</text>
+<text x="750.0" y="152" font-size="13.5" font-weight="400" fill="#2B333A" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >e.g. “They are traitors who sold out the nation.”</text>
+<line x1="750.0" y1="172" x2="750.0" y2="206" stroke="#5B6670" stroke-width="2.2" marker-end="url(#ah)"/>
+<rect x="370" y="208" width="760" height="72" rx="10" fill="#F3F4F5" stroke="#B7BEC4" stroke-width="1.5"/>
+<text x="750.0" y="236" font-size="16" font-weight="700" fill="#2F3B45" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >RoBERTa byte-pair tokenizer</text>
+<text x="750.0" y="260" font-size="13.5" font-weight="400" fill="#2B333A" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >&lt;s&gt; They are traitors … &lt;/s&gt; · up to 160 tokens · offset mapping kept</text>
+<line x1="750.0" y1="280" x2="750.0" y2="314" stroke="#5B6670" stroke-width="2.2" marker-end="url(#ah)"/>
+<rect x="370" y="316" width="760" height="140" rx="10" fill="#EEF4FA" stroke="#9DB9D6" stroke-width="1.5"/>
+<text x="750.0" y="344" font-size="16" font-weight="700" fill="#1F4E79" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >RoBERTa-base encoder (shared)</text>
+<text x="750.0" y="368" font-size="13.5" font-weight="400" fill="#2B333A" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >12 transformer layers · hidden size 768 · 12 attention heads</text>
+<text x="750.0" y="388" font-size="13.5" font-weight="400" fill="#2B333A" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >about 125 million parameters, pre-trained checkpoint</text>
+<text x="750.0" y="408" font-size="13.5" font-weight="400" fill="#2B333A" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >dropout 0.1 on the output</text>
+<text x="750.0" y="428" font-size="13.5" font-weight="700" fill="#1D2329" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >one 768-dimensional vector per token; &lt;s&gt; summarises the sentence</text>
+<rect x="414.0" y="486" width="77.0" height="44" rx="6" fill="#FFFFFF" stroke="#8A5410" stroke-width="1.4"/>
+<text x="452.5" y="514" font-size="13" font-weight="700" fill="#8A5410" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >&lt;s&gt;</text>
+<rect x="499.0" y="486" width="77.0" height="44" rx="6" fill="#FFFFFF" stroke="#1F4E79" stroke-width="1.4"/>
+<text x="537.5" y="514" font-size="13" font-weight="400" fill="#1F4E79" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >They</text>
+<rect x="584.0" y="486" width="77.0" height="44" rx="6" fill="#FFFFFF" stroke="#1F4E79" stroke-width="1.4"/>
+<text x="622.5" y="514" font-size="13" font-weight="400" fill="#1F4E79" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >are</text>
+<rect x="669.0" y="486" width="77.0" height="44" rx="6" fill="#FFFFFF" stroke="#1F4E79" stroke-width="1.4"/>
+<text x="707.5" y="514" font-size="13" font-weight="400" fill="#1F4E79" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >trait</text>
+<rect x="754.0" y="486" width="77.0" height="44" rx="6" fill="#FFFFFF" stroke="#1F4E79" stroke-width="1.4"/>
+<text x="792.5" y="514" font-size="13" font-weight="400" fill="#1F4E79" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >ors</text>
+<rect x="839.0" y="486" width="77.0" height="44" rx="6" fill="#FFFFFF" stroke="#1F4E79" stroke-width="1.4"/>
+<text x="877.5" y="514" font-size="13" font-weight="400" fill="#1F4E79" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >who</text>
+<rect x="924.0" y="486" width="77.0" height="44" rx="6" fill="#FFFFFF" stroke="#1F4E79" stroke-width="1.4"/>
+<text x="962.5" y="514" font-size="13" font-weight="400" fill="#1F4E79" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >…</text>
+<rect x="1009.0" y="486" width="77.0" height="44" rx="6" fill="#FFFFFF" stroke="#1F4E79" stroke-width="1.4"/>
+<text x="1047.5" y="514" font-size="13" font-weight="400" fill="#1F4E79" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >&lt;/s&gt;</text>
+<line x1="452.5" y1="456" x2="452.5" y2="484" stroke="#B7BEC4" stroke-width="1.2"/>
+<line x1="537.5" y1="456" x2="537.5" y2="484" stroke="#B7BEC4" stroke-width="1.2"/>
+<line x1="622.5" y1="456" x2="622.5" y2="484" stroke="#B7BEC4" stroke-width="1.2"/>
+<line x1="707.5" y1="456" x2="707.5" y2="484" stroke="#B7BEC4" stroke-width="1.2"/>
+<line x1="792.5" y1="456" x2="792.5" y2="484" stroke="#B7BEC4" stroke-width="1.2"/>
+<line x1="877.5" y1="456" x2="877.5" y2="484" stroke="#B7BEC4" stroke-width="1.2"/>
+<line x1="962.5" y1="456" x2="962.5" y2="484" stroke="#B7BEC4" stroke-width="1.2"/>
+<line x1="1047.5" y1="456" x2="1047.5" y2="484" stroke="#B7BEC4" stroke-width="1.2"/>
+<rect x="70" y="640" width="400" height="140" rx="10" fill="#FCF3E6" stroke="#DDB98A" stroke-width="1.5"/>
+<text x="84" y="662" font-size="11" font-weight="700" fill="#8A5410" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" letter-spacing="1.3">SENTENCE</text>
+<text x="84" y="688" font-size="16" font-weight="700" fill="#8A5410" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >① Binary head</text>
+<text x="84" y="712" font-size="13.5" font-weight="400" fill="#2B333A" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >Linear 768 → 1 on &lt;s&gt;, sigmoid</text>
+<text x="84" y="732" font-size="13.5" font-weight="400" fill="#2B333A" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >P(sentence contains propaganda)</text>
+<text x="84" y="752" font-size="13.5" font-weight="400" fill="#2B333A" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >decision threshold 0.10</text>
+<rect x="550" y="640" width="400" height="140" rx="10" fill="#FCF3E6" stroke="#DDB98A" stroke-width="1.5"/>
+<text x="564" y="662" font-size="11" font-weight="700" fill="#8A5410" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" letter-spacing="1.3">SENTENCE</text>
+<text x="564" y="688" font-size="16" font-weight="700" fill="#8A5410" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >② Technique head</text>
+<text x="564" y="712" font-size="13.5" font-weight="400" fill="#2B333A" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >Linear 768 → 14 on &lt;s&gt;</text>
+<text x="564" y="732" font-size="13.5" font-weight="400" fill="#2B333A" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >one sigmoid per technique (multi-label)</text>
+<text x="564" y="752" font-size="13.5" font-weight="400" fill="#2B333A" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >shared threshold 0.65</text>
+<rect x="1030" y="640" width="400" height="140" rx="10" fill="#EEF4FA" stroke="#9DB9D6" stroke-width="1.5"/>
+<text x="1044" y="662" font-size="11" font-weight="700" fill="#1F4E79" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" letter-spacing="1.3">TOKEN</text>
+<text x="1044" y="688" font-size="16" font-weight="700" fill="#1F4E79" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >③ Span head</text>
+<text x="1044" y="712" font-size="13.5" font-weight="400" fill="#2B333A" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >Linear 768 → 2 on every token</text>
+<text x="1044" y="732" font-size="13.5" font-weight="400" fill="#2B333A" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >softmax: inside / outside a fragment</text>
+<text x="1044" y="752" font-size="13.5" font-weight="400" fill="#2B333A" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >threshold 0.50</text>
+<path d="M452.5,530 L452.5,600 L270.0,600 L270.0,637" fill="none" stroke="#5B6670" stroke-width="2.2" marker-end="url(#ah)"/>
+<path d="M452.5,600 L750.0,600 L750.0,637" fill="none" stroke="#5B6670" stroke-width="2.2" marker-end="url(#ah)"/>
+<path d="M877.5,530 L877.5,612 L1230.0,612 L1230.0,637" fill="none" stroke="#5B6670" stroke-width="2.2" marker-end="url(#ah)"/>
+<line x1="270.0" y1="780" x2="270.0" y2="847" stroke="#5B6670" stroke-width="2.2" marker-end="url(#ah)"/>
+<rect x="70" y="850" width="400" height="70" rx="35" fill="#FFFFFF" stroke="#2F3B45" stroke-width="1.5"/>
+<text x="270.0" y="880" font-size="15" font-weight="700" fill="#2F3B45" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >Verdict + probability</text>
+<text x="270.0" y="902" font-size="12.5" font-weight="400" fill="#55606A" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >flagged if P ≥ threshold</text>
+<line x1="750.0" y1="780" x2="750.0" y2="847" stroke="#5B6670" stroke-width="2.2" marker-end="url(#ah)"/>
+<rect x="550" y="850" width="400" height="70" rx="35" fill="#FFFFFF" stroke="#2F3B45" stroke-width="1.5"/>
+<text x="750.0" y="880" font-size="15" font-weight="700" fill="#2F3B45" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >Named techniques</text>
+<text x="750.0" y="902" font-size="12.5" font-weight="400" fill="#55606A" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >shown only for flagged sentences</text>
+<line x1="1230.0" y1="780" x2="1230.0" y2="847" stroke="#5B6670" stroke-width="2.2" marker-end="url(#ah)"/>
+<rect x="1030" y="850" width="400" height="70" rx="35" fill="#FFFFFF" stroke="#2F3B45" stroke-width="1.5"/>
+<text x="1230.0" y="880" font-size="15" font-weight="700" fill="#2F3B45" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >Highlighted fragments</text>
+<text x="1230.0" y="902" font-size="12.5" font-weight="400" fill="#55606A" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >tokens joined → character offsets</text>
+<line x1="470" y1="885" x2="546" y2="885" stroke="#5B6670" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#ah)"/>
+<text x="40" y="1000" font-size="13.5" font-weight="400" fill="#1D2329" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >Training loss:  L = L_bin + L_tech + L_span   (class-weighted binary cross-entropy, per-class weighted BCE, token cross-entropy with inside weight 3)</text>
+<text x="40" y="1030" font-size="12.5" font-weight="400" fill="#55606A" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" >Thresholds are tuned on the validation set and stored with the model in meta.json. The sentence decision gates the technique output (dashed arrow) and the span output in the same way.</text>
+</svg>

@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#07080A" />
+    <meta name="description" content="Propaganda Intelligence. Understand the narrative. Detect the influence." />
+    <link rel="icon" type="image/svg+xml" href="/mark.svg" />
+    <title>Propaganda Intelligence</title>
+    <script>
+      (function() {
+        try {
+          var direct = localStorage.getItem("pi.theme");
+          var prefs = JSON.parse(localStorage.getItem("pi.prefs") || "{}");
+          var setting = direct || prefs.theme || "midnight-dark";
+          var theme = setting;
+          if (setting === "system") {
+            theme = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "midnight-dark" : "clean-light";
+          }
+          document.documentElement.setAttribute("data-theme", theme);
+          document.documentElement.style.colorScheme = theme === "clean-light" ? "light" : "dark";
+          var meta = document.querySelector('meta[name="theme-color"]');
+          if (meta) {
+            var colors = { "midnight-dark": "#07080a", "clean-light": "#f7f6f2", "midnight-blue": "#070d18" };
+            meta.setAttribute("content", colors[theme] || "#07080a");
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

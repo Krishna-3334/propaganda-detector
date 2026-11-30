@@ -1,0 +1,63 @@
+# Production-style stack: PostgreSQL, Redis, API, web.
+#   cp infrastructure/.env.example infrastructure/.env   (then fill in the secrets)
+#   docker compose -f infrastructure/docker-compose.yml --env-file infrastructure/.env up -d --build
+name: propaganda-intelligence
+
+services:
+  db:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-propaganda}
+      POSTGRES_USER: ${POSTGRES_USER:-propaganda}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD in infrastructure/.env}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-propaganda} -d ${POSTGRES_DB:-propaganda}"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  redis:
+    image: redis:7-alpine
+    restart: unless-stopped
+    command: ["redis-server", "--save", "", "--appendonly", "no"]   # rate-limit counters only; nothing to persist
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 3s
+      retries: 5
+
+  backend:
+    build:
+      context: ..
+      dockerfile: backend/Dockerfile
+    restart: unless-stopped
+    depends_on:
+      db: { condition: service_healthy }
+      redis: { condition: service_healthy }
+    environment:
+      PI_ENVIRONMENT: production
+      PI_SECRET_KEY: ${PI_SECRET_KEY:?set PI_SECRET_KEY in infrastructure/.env}
+      PI_DATABASE_URL: postgresql+psycopg://${POSTGRES_USER:-propaganda}:${POSTGRES_PASSWORD}@db:5432/${POSTGRES_DB:-propaganda}
+      PI_REDIS_URL: redis://redis:6379/0
+      PI_CORS_ORIGINS: ${PI_CORS_ORIGINS:-http://localhost:8080}
+      PI_INFERENCE_DEVICE: ${PI_INFERENCE_DEVICE:-cpu}
+    volumes:
+      - ../ml/models:/srv/ml/models:ro     # trained weights, read-only
+      - storage:/srv/storage               # generated reports and uploaded images
+
+  frontend:
+    build:
+      context: ..
+      dockerfile: frontend/Dockerfile
+    restart: unless-stopped
+    depends_on:
+      backend: { condition: service_healthy }
+    ports:
+      - "${WEB_PORT:-8080}:80"
+
+volumes:
+  pgdata:
+  storage:
